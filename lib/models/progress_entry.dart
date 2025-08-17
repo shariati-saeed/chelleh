@@ -1,0 +1,1 @@
+class ProgressEntry {int? id; int goalId; String date; int successPercent; ProgressEntry({this.id, required this.goalId, required this.date, required this.successPercent});}

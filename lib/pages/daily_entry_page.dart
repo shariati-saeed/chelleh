@@ -1,0 +1,1 @@
+import 'package:flutter/material.dart'; class DailyEntryPage extends StatelessWidget { @override Widget build(BuildContext context) { return Scaffold(appBar: AppBar(title: Text('ثبت روزانه')), body: Center(child: Text('درصد امروز'))); }}

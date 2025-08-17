@@ -1,0 +1,1 @@
+class Goal {int? id; String title; String description; Goal({this.id, required this.title, required this.description});}

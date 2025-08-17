@@ -1,0 +1,1 @@
+import 'package:flutter/material.dart'; class GoalsPage extends StatelessWidget { @override Widget build(BuildContext context) { return Scaffold(appBar: AppBar(title: Text('اهداف')), body: Center(child: Text('ثبت اهداف'))); }}
